@@ -990,6 +990,12 @@
     "path": "Fizban_s Treasury of Dragons/MZ4250 - Dragon Red Greatwyrm.glb"
   },
   {
+    "name": "MZ4250 - Elder Brain Dragon",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Elder Brain Dragon.glb"
+  },
+  {
     "name": "MZ4250 - Deathpact Angel",
     "folder": "Guild Master's Guide to Ravnica",
     "subfolder": "",
@@ -1396,6 +1402,12 @@
     "folder": "Misc",
     "subfolder": "NPCs",
     "path": "Misc/NPCs/MZ4250 - D20 Barbarian.glb"
+  },
+  {
+    "name": "MZ4250 - Demogorgon Skull",
+    "folder": "Misc",
+    "subfolder": "D",
+    "path": "Misc/D/MZ4250 - Demogorgon Skull.glb"
   },
   {
     "name": "MZ4250 - Doggy Steel Defender_Aged",
@@ -1812,6 +1824,12 @@
     "path": "Monster Manual/D/Dragon/MZ4250 - Ancient Green Dragon_2025.glb"
   },
   {
+    "name": "MZ4250 - Ancient Red Dragon 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Dragon",
+    "path": "Monster Manual/D/Dragon/MZ4250 - Ancient Red Dragon 2025.glb"
+  },
+  {
     "name": "MZ4250 - Androsphinx",
     "folder": "Monster Manual",
     "subfolder": "S",
@@ -1882,6 +1900,12 @@
     "folder": "Monster Manual",
     "subfolder": "Y/Yugoloths",
     "path": "Monster Manual/Y/Yugoloths/MZ4250 - Arcanaloth.glb"
+  },
+  {
+    "name": "MZ4250 - Arcanaloth 2025",
+    "folder": "Monster Manual",
+    "subfolder": "Y/Yugoloths",
+    "path": "Monster Manual/Y/Yugoloths/MZ4250 - Arcanaloth 2025.glb"
   },
   {
     "name": "MZ4250 - Arch Mage Female",
@@ -2008,6 +2032,12 @@
     "folder": "Monster Manual",
     "subfolder": "D/Demons",
     "path": "Monster Manual/D/Demons/MZ4250 - Balor.glb"
+  },
+  {
+    "name": "MZ4250 - Banderhobb 2025",
+    "folder": "Monster Manual",
+    "subfolder": "B",
+    "path": "Monster Manual/B/MZ4250 - Banderhobb 2025.glb"
   },
   {
     "name": "MZ4250 - Bandit Captain 01",
@@ -2296,6 +2326,18 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
     "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Berserker Female 02.glb"
+  },
+  {
+    "name": "MZ4250 - Black Pudding 2025",
+    "folder": "Monster Manual",
+    "subfolder": "O/Oozes",
+    "path": "Monster Manual/O/Oozes/MZ4250 - Black Pudding 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Black Pudding_split 2025",
+    "folder": "Monster Manual",
+    "subfolder": "O/Oozes",
+    "path": "Monster Manual/O/Oozes/MZ4250 - Black Pudding_split 2025.glb"
   },
   {
     "name": "MZ4250 - Blink Dog",
@@ -3978,6 +4020,12 @@
     "path": "Monster Manual/D/Demons/MZ4250 - Goristro 2025.glb"
   },
   {
+    "name": "MZ4250 - Gray Slaad_sword",
+    "folder": "Monster Manual",
+    "subfolder": "S/Slaadi",
+    "path": "Monster Manual/S/Slaadi/MZ4250 - Gray Slaad_sword.glb"
+  },
+  {
     "name": "MZ4250 - Green Dragon Wyrmling_2025",
     "folder": "Monster Manual",
     "subfolder": "D/Dragon",
@@ -4042,6 +4090,18 @@
     "folder": "Monster Manual",
     "subfolder": "G",
     "path": "Monster Manual/G/MZ4250 - Gynosphinx.glb"
+  },
+  {
+    "name": "MZ4250 - Half Elf Female Monk_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Half Elf Female Monk_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Half Elf Female Monk_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Half Elf Female Monk_2 2025.glb"
   },
   {
     "name": "MZ4250 - Half Ogre Updated",
@@ -4134,6 +4194,18 @@
     "path": "Monster Manual/H/MZ4250 - Hippogriff.glb"
   },
   {
+    "name": "MZ4250 - Hobgoblin Captain Female 2025",
+    "folder": "Monster Manual",
+    "subfolder": "H",
+    "path": "Monster Manual/H/MZ4250 - Hobgoblin Captain Female 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Hobgoblin Captain Male 2025",
+    "folder": "Monster Manual",
+    "subfolder": "H",
+    "path": "Monster Manual/H/MZ4250 - Hobgoblin Captain Male 2025.glb"
+  },
+  {
     "name": "MZ4250 - Hobgoblin Soldier",
     "folder": "Monster Manual",
     "subfolder": "H",
@@ -4162,6 +4234,12 @@
     "folder": "Monster Manual",
     "subfolder": "D/Devils",
     "path": "Monster Manual/D/Devils/MZ4250 - Horned Devil.glb"
+  },
+  {
+    "name": "MZ4250 - Horned Devil 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Devils",
+    "path": "Monster Manual/D/Devils/MZ4250 - Horned Devil 2025.glb"
   },
   {
     "name": "MZ4250 - Human Female Bard 3_a",
@@ -4218,6 +4296,18 @@
     "path": "Monster Manual/H/MZ4250 - Hydra.glb"
   },
   {
+    "name": "MZ4250 - Hydra 2025",
+    "folder": "Monster Manual",
+    "subfolder": "H",
+    "path": "Monster Manual/H/MZ4250 - Hydra 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Hydra_abyssal 2025",
+    "folder": "Monster Manual",
+    "subfolder": "H",
+    "path": "Monster Manual/H/MZ4250 - Hydra_abyssal 2025.glb"
+  },
+  {
     "name": "MZ4250 - Hyena",
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
@@ -4258,6 +4348,30 @@
     "folder": "Monster Manual",
     "subfolder": "G/Golems",
     "path": "Monster Manual/G/Golems/MZ4250 - Iron Golem.glb"
+  },
+  {
+    "name": "MZ4250 - Iron Golem 2025",
+    "folder": "Monster Manual",
+    "subfolder": "G/Golems",
+    "path": "Monster Manual/G/Golems/MZ4250 - Iron Golem 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Iron Golem_aged 2025",
+    "folder": "Monster Manual",
+    "subfolder": "G/Golems",
+    "path": "Monster Manual/G/Golems/MZ4250 - Iron Golem_aged 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Kenku_lantern 2025",
+    "folder": "Monster Manual",
+    "subfolder": "K",
+    "path": "Monster Manual/K/MZ4250 - Kenku_lantern 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Kenku_rogue 2025",
+    "folder": "Monster Manual",
+    "subfolder": "K",
+    "path": "Monster Manual/K/MZ4250 - Kenku_rogue 2025.glb"
   },
   {
     "name": "MZ4250 - King",
@@ -4350,6 +4464,12 @@
     "path": "Monster Manual/K/MZ4250 - Kobold Paladin on Boar Mount.glb"
   },
   {
+    "name": "MZ4250 - Kobold Sorcerer 2025",
+    "folder": "Monster Manual",
+    "subfolder": "K",
+    "path": "Monster Manual/K/MZ4250 - Kobold Sorcerer 2025.glb"
+  },
+  {
     "name": "MZ4250 - Kraken Body",
     "folder": "Monster Manual",
     "subfolder": "K/Kraken",
@@ -4386,16 +4506,46 @@
     "path": "Monster Manual/L/MZ4250 - Lamia Male.glb"
   },
   {
+    "name": "MZ4250 - Larvae_happy 2025",
+    "folder": "Monster Manual",
+    "subfolder": "L",
+    "path": "Monster Manual/L/MZ4250 - Larvae_happy 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Larvae_mad 2025",
+    "folder": "Monster Manual",
+    "subfolder": "L",
+    "path": "Monster Manual/L/MZ4250 - Larvae_mad 2025.glb"
+  },
+  {
     "name": "MZ4250 - Lemur",
     "folder": "Monster Manual",
     "subfolder": "D/Devils",
     "path": "Monster Manual/D/Devils/MZ4250 - Lemur.glb"
   },
   {
+    "name": "MZ4250 - Lemure_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Devils",
+    "path": "Monster Manual/D/Devils/MZ4250 - Lemure_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Lemure_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Devils",
+    "path": "Monster Manual/D/Devils/MZ4250 - Lemure_2 2025.glb"
+  },
+  {
     "name": "MZ4250 - Lich",
     "folder": "Monster Manual",
     "subfolder": "L",
     "path": "Monster Manual/L/MZ4250 - Lich.glb"
+  },
+  {
+    "name": "MZ4250 - Lich_female 2025",
+    "folder": "Monster Manual",
+    "subfolder": "L",
+    "path": "Monster Manual/L/MZ4250 - Lich_female 2025.glb"
   },
   {
     "name": "MZ4250 - Lion",
@@ -4818,6 +4968,12 @@
     "path": "Monster Manual/N/MZ4250 - Nightmare_alt Mount.glb"
   },
   {
+    "name": "MZ4250 - Noblewoman on Throne",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Noblewoman on Throne.glb"
+  },
+  {
     "name": "MZ4250 - Nothic",
     "folder": "Monster Manual",
     "subfolder": "N",
@@ -5100,6 +5256,18 @@
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Polar Bear Mount.glb"
   },
   {
+    "name": "MZ4250 - Pony",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix A_ Miscellaneous Creatures",
+    "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Pony.glb"
+  },
+  {
+    "name": "MZ4250 - Pony Mount",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix A_ Miscellaneous Creatures",
+    "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Pony Mount.glb"
+  },
+  {
     "name": "MZ4250 - Pseudodragon",
     "folder": "Monster Manual",
     "subfolder": "P",
@@ -5170,6 +5338,12 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Raven.glb"
+  },
+  {
+    "name": "MZ4250 - Red Panda",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix A_ Miscellaneous Creatures",
+    "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Red Panda.glb"
   },
   {
     "name": "MZ4250 - Reef Shark",
@@ -5326,6 +5500,18 @@
     "folder": "Monster Manual",
     "subfolder": "S",
     "path": "Monster Manual/S/MZ4250 - Shrieker Fungus_2025.glb"
+  },
+  {
+    "name": "MZ4250 - Silver Dragonborn Male Sorcerer_1",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Silver Dragonborn Male Sorcerer_1.glb"
+  },
+  {
+    "name": "MZ4250 - Silver Dragonborn Male Sorcerer_2",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Silver Dragonborn Male Sorcerer_2.glb"
   },
   {
     "name": "MZ4250 - Skeletal Warhorse",
@@ -7476,6 +7662,18 @@
     "path": "Princes of the Apocalypse/MZ4250 - Weeping Colossus_2025.glb"
   },
   {
+    "name": "MZ4250 - Eldritch Lich 2025",
+    "folder": "Spelljammer - Adventures in Space",
+    "subfolder": "",
+    "path": "Spelljammer - Adventures in Space/MZ4250 - Eldritch Lich 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Goon Balloon",
+    "folder": "Spelljammer - Adventures in Space",
+    "subfolder": "",
+    "path": "Spelljammer - Adventures in Space/MZ4250 - Goon Balloon.glb"
+  },
+  {
     "name": "MZ4250 - Plasmoid Barbarian (Blue)",
     "folder": "Spelljammer - Adventures in Space",
     "subfolder": "",
@@ -7930,6 +8128,12 @@
     "folder": "Tome of Beasts",
     "subfolder": "",
     "path": "Tome of Beasts/MZ4250 - Empty Cloak.glb"
+  },
+  {
+    "name": "MZ4250 - Fear Smith",
+    "folder": "Tome of Beasts",
+    "subfolder": "",
+    "path": "Tome of Beasts/MZ4250 - Fear Smith.glb"
   },
   {
     "name": "MZ4250 - Gnoll Havoc Runner",
