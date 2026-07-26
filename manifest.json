@@ -1338,6 +1338,12 @@
     "path": "Misc/NPCs/MZ4250 - Angry Baker.glb"
   },
   {
+    "name": "MZ4250 - Basset Hound",
+    "folder": "Misc",
+    "subfolder": "B",
+    "path": "Misc/B/MZ4250 - Basset Hound.glb"
+  },
+  {
     "name": "MZ4250 - Bed Dragon",
     "folder": "Misc",
     "subfolder": "B",
@@ -1632,6 +1638,12 @@
     "path": "Misc/K/MZ4250 - Kuchisake-Onna w scissors.glb"
   },
   {
+    "name": "MZ4250 - Lady Beatrice Basset Hound Fighter",
+    "folder": "Misc",
+    "subfolder": "B",
+    "path": "Misc/B/MZ4250 - Lady Beatrice Basset Hound Fighter.glb"
+  },
+  {
     "name": "MZ4250 - Living Spellbook",
     "folder": "Misc",
     "subfolder": "L",
@@ -1818,6 +1830,18 @@
     "path": "Monster Manual/E/Elementals/MZ4250 - Air Elemental_FireAlt_2025.glb"
   },
   {
+    "name": "MZ4250 - Allosaurus 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix A_ Miscellaneous Creatures",
+    "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Allosaurus 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Ancient Blue Dragon 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Dragon",
+    "path": "Monster Manual/D/Dragon/MZ4250 - Ancient Blue Dragon 2025.glb"
+  },
+  {
     "name": "MZ4250 - Ancient Green Dragon_2025",
     "folder": "Monster Manual",
     "subfolder": "D/Dragon",
@@ -1912,6 +1936,24 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
     "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Arch Mage Female.glb"
+  },
+  {
+    "name": "MZ4250 - Archmage Female_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archmage Female_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Archmage Female_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archmage Female_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Archmage Female_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archmage Female_3 2025.glb"
   },
   {
     "name": "MZ4250 - Artificer Spider Familiar - Bronze  - Rusty",
@@ -3294,6 +3336,24 @@
     "path": "Monster Manual/G/MZ4250 - Elf Female Bard_2.glb"
   },
   {
+    "name": "MZ4250 - Elf Female Paladin_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Elf Female Paladin_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Elf Female Paladin_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Elf Female Paladin_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Elf Female Paladin_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Elf Female Paladin_3 2025.glb"
+  },
+  {
     "name": "MZ4250 - Empyrean",
     "folder": "Monster Manual",
     "subfolder": "E",
@@ -3712,6 +3772,12 @@
     "folder": "Monster Manual",
     "subfolder": "G/Gith",
     "path": "Monster Manual/G/Gith/MZ4250 - Githyanki Warrior.glb"
+  },
+  {
+    "name": "MZ4250 - Githyanki Warrior Female 2025",
+    "folder": "Monster Manual",
+    "subfolder": "G/Gith",
+    "path": "Monster Manual/G/Gith/MZ4250 - Githyanki Warrior Female 2025.glb"
   },
   {
     "name": "MZ4250 - Githzerai Monk",
@@ -4542,6 +4608,12 @@
     "path": "Monster Manual/L/MZ4250 - Lich.glb"
   },
   {
+    "name": "MZ4250 - Lich Male 2025",
+    "folder": "Monster Manual",
+    "subfolder": "L",
+    "path": "Monster Manual/L/MZ4250 - Lich Male 2025.glb"
+  },
+  {
     "name": "MZ4250 - Lich_female 2025",
     "folder": "Monster Manual",
     "subfolder": "L",
@@ -4614,6 +4686,30 @@
     "path": "Monster Manual/L/MZ4250 - Lizardfolk with Spear_alt2.glb"
   },
   {
+    "name": "MZ4250 - Mage Apprentice Female_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Mage Apprentice Female_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Mage Apprentice Female_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Mage Apprentice Female_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Mage Apprentice Male_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Mage Apprentice Male_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Mage Apprentice Male_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Mage Apprentice Male_2 2025.glb"
+  },
+  {
     "name": "MZ4250 - Mage Female",
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
@@ -4624,6 +4720,18 @@
     "folder": "Monster Manual",
     "subfolder": "M",
     "path": "Monster Manual/M/MZ4250 - Magmin.glb"
+  },
+  {
+    "name": "MZ4250 - Magmin_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "E/Elementals",
+    "path": "Monster Manual/E/Elementals/MZ4250 - Magmin_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Magmin_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "E/Elementals",
+    "path": "Monster Manual/E/Elementals/MZ4250 - Magmin_2 2025.glb"
   },
   {
     "name": "MZ4250 - Mammoth",
@@ -4704,6 +4812,18 @@
     "path": "Monster Manual/M/MZ4250 - Medusa Classic.glb"
   },
   {
+    "name": "MZ4250 - Medusa Female 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Medusa Female 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Medusa Male 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Medusa Male 2025.glb"
+  },
+  {
     "name": "MZ4250 - Mephit (Dust)",
     "folder": "Monster Manual",
     "subfolder": "M/Mephit",
@@ -4776,10 +4896,22 @@
     "path": "Monster Manual/M/MZ4250 - Mindflayer.glb"
   },
   {
+    "name": "MZ4250 - Mindflayer 2025_1",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Mindflayer 2025_1.glb"
+  },
+  {
     "name": "MZ4250 - Mindflayer_alt",
     "folder": "Monster Manual",
     "subfolder": "M",
     "path": "Monster Manual/M/MZ4250 - Mindflayer_alt.glb"
+  },
+  {
+    "name": "MZ4250 - Mindflayer_new 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Mindflayer_new 2025.glb"
   },
   {
     "name": "MZ4250 - Minotaur (Brown)",
@@ -5892,6 +6024,24 @@
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Tyrannosaurus Rex.glb"
   },
   {
+    "name": "MZ4250 - Ulitharid_1",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Ulitharid_1.glb"
+  },
+  {
+    "name": "MZ4250 - Ulitharid_2",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Ulitharid_2.glb"
+  },
+  {
+    "name": "MZ4250 - Ulitharid_3",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Ulitharid_3.glb"
+  },
+  {
     "name": "MZ4250 - Ultroloth (Green)",
     "folder": "Monster Manual",
     "subfolder": "Y/Yugoloths",
@@ -6184,6 +6334,18 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Winter Wolf.glb"
+  },
+  {
+    "name": "MZ4250 - Wizard Female with Giant Paintbrush_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Wizard Female with Giant Paintbrush_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Wizard Female with Giant Paintbrush_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Wizard Female with Giant Paintbrush_2 2025.glb"
   },
   {
     "name": "MZ4250 - Wolf",
@@ -7884,10 +8046,28 @@
     "path": "Terrain, Ships & Scatter/MZ4250 - Kobold Cannon.glb"
   },
   {
+    "name": "MZ4250 - Open Grave Site_new",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Open Grave Site_new.glb"
+  },
+  {
+    "name": "MZ4250 - Open Grave Site_old",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Open Grave Site_old.glb"
+  },
+  {
     "name": "MZ4250 - Summoning Cirle Animated",
     "folder": "Terrain, Ships & Scatter",
     "subfolder": "",
     "path": "Terrain, Ships & Scatter/MZ4250 - Summoning Cirle Animated.glb"
+  },
+  {
+    "name": "MZ4250 - Zombies coming out of ground",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Zombies coming out of ground.glb"
   },
   {
     "name": "MZ4250 - Agdon Longscarf",
@@ -8476,6 +8656,12 @@
     "folder": "Volo's Guide to Monsters",
     "subfolder": "L",
     "path": "Volo's Guide to Monsters/L/MZ4250 - Leucrotta.glb"
+  },
+  {
+    "name": "MZ4250 - Neothelid",
+    "folder": "Waterdeep - Dungeon of the Mad Mage",
+    "subfolder": "",
+    "path": "Waterdeep - Dungeon of the Mad Mage/MZ4250 - Neothelid.glb"
   },
   {
     "name": "MZ4250 - Yuan-Ti Abomination_Cobra",
