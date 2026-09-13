@@ -1482,6 +1482,18 @@
     "path": "Misc/NPCs/MZ4250 - Gnome Male Alchemist Artificer Old_c.glb"
   },
   {
+    "name": "MZ4250 - Gnome_1 4K",
+    "folder": "Misc",
+    "subfolder": "G",
+    "path": "Misc/G/MZ4250 - Gnome_1 4K.glb"
+  },
+  {
+    "name": "MZ4250 - Gnome_2 4K",
+    "folder": "Misc",
+    "subfolder": "G",
+    "path": "Misc/G/MZ4250 - Gnome_2 4K.glb"
+  },
+  {
     "name": "MZ4250 - Goat Steel Defender",
     "folder": "Misc",
     "subfolder": "G",
@@ -1954,6 +1966,30 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
     "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archmage Female_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Archpriest Female_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archpriest Female_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Archpriest Female_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archpriest Female_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Archpriest Male_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archpriest Male_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Archpriest Male_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Archpriest Male_2 2025.glb"
   },
   {
     "name": "MZ4250 - Artificer Spider Familiar - Bronze  - Rusty",
@@ -4152,6 +4188,12 @@
     "path": "Monster Manual/N/Nagas/MZ4250 - Guardian Naga.glb"
   },
   {
+    "name": "MZ4250 - Gukthias Blight 2025",
+    "folder": "Monster Manual",
+    "subfolder": "B/Blights",
+    "path": "Monster Manual/B/Blights/MZ4250 - Gukthias Blight 2025.glb"
+  },
+  {
     "name": "MZ4250 - Gynosphinx",
     "folder": "Monster Manual",
     "subfolder": "G",
@@ -4908,6 +4950,12 @@
     "path": "Monster Manual/M/MZ4250 - Mindflayer_alt.glb"
   },
   {
+    "name": "MZ4250 - Mindflayer_brain 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M",
+    "path": "Monster Manual/M/MZ4250 - Mindflayer_brain 2025.glb"
+  },
+  {
     "name": "MZ4250 - Mindflayer_new 2025",
     "folder": "Monster Manual",
     "subfolder": "M",
@@ -5082,6 +5130,12 @@
     "path": "Monster Manual/H/Hags/MZ4250 - Night Hag.glb"
   },
   {
+    "name": "MZ4250 - Night Hag 2025",
+    "folder": "Monster Manual",
+    "subfolder": "H/Hags",
+    "path": "Monster Manual/H/Hags/MZ4250 - Night Hag 2025.glb"
+  },
+  {
     "name": "MZ4250 - Nightmare",
     "folder": "Monster Manual",
     "subfolder": "N",
@@ -5110,6 +5164,12 @@
     "folder": "Monster Manual",
     "subfolder": "N",
     "path": "Monster Manual/N/MZ4250 - Nothic.glb"
+  },
+  {
+    "name": "MZ4250 - Nothic_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "N",
+    "path": "Monster Manual/N/MZ4250 - Nothic_2 2025.glb"
   },
   {
     "name": "MZ4250 - Nycaloth (Green)",
@@ -5164,6 +5224,12 @@
     "folder": "Monster Manual",
     "subfolder": "O",
     "path": "Monster Manual/O/MZ4250 - Oni.glb"
+  },
+  {
+    "name": "MZ4250 - Oni Male 2025",
+    "folder": "Monster Manual",
+    "subfolder": "G/Giants",
+    "path": "Monster Manual/G/Giants/MZ4250 - Oni Male 2025.glb"
   },
   {
     "name": "MZ4250 - Orc Male Warrior_blue_glaive",
@@ -5340,6 +5406,18 @@
     "path": "Monster Manual/P/MZ4250 - Piercer.glb"
   },
   {
+    "name": "MZ4250 - Piercer 2025 4K",
+    "folder": "Monster Manual",
+    "subfolder": "P",
+    "path": "Monster Manual/P/MZ4250 - Piercer 2025 4K.glb"
+  },
+  {
+    "name": "MZ4250 - Piercer Hiding 2025 4K",
+    "folder": "Monster Manual",
+    "subfolder": "P",
+    "path": "Monster Manual/P/MZ4250 - Piercer Hiding 2025 4K.glb"
+  },
+  {
     "name": "MZ4250 - Pirate Captain Female",
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
@@ -5374,6 +5452,18 @@
     "folder": "Monster Manual",
     "subfolder": "P",
     "path": "Monster Manual/P/MZ4250 - Pixie.glb"
+  },
+  {
+    "name": "MZ4250 - Planetar Female 2025 4K",
+    "folder": "Monster Manual",
+    "subfolder": "P",
+    "path": "Monster Manual/P/MZ4250 - Planetar Female 2025 4K.glb"
+  },
+  {
+    "name": "MZ4250 - Planetar Male 2025 4K",
+    "folder": "Monster Manual",
+    "subfolder": "P",
+    "path": "Monster Manual/P/MZ4250 - Planetar Male 2025 4K.glb"
   },
   {
     "name": "MZ4250 - Polar Bear",
@@ -5428,6 +5518,18 @@
     "folder": "Monster Manual",
     "subfolder": "Q",
     "path": "Monster Manual/Q/MZ4250 - Quaggoth.glb"
+  },
+  {
+    "name": "MZ4250 - Quaggoth_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "Q",
+    "path": "Monster Manual/Q/MZ4250 - Quaggoth_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Quaggoth_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "Q",
+    "path": "Monster Manual/Q/MZ4250 - Quaggoth_2 2025.glb"
   },
   {
     "name": "MZ4250 - Quasit",
@@ -5940,6 +6042,12 @@
     "path": "Monster Manual/T/MZ4250 - Treant_Blighted_25.glb"
   },
   {
+    "name": "MZ4250 - Tree Blight 2025",
+    "folder": "Monster Manual",
+    "subfolder": "B/Blights",
+    "path": "Monster Manual/B/Blights/MZ4250 - Tree Blight 2025.glb"
+  },
+  {
     "name": "MZ4250 - Tribal Female Warrior Drow",
     "folder": "Monster Manual",
     "subfolder": "D/Drow",
@@ -6220,6 +6328,18 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Warhorse Running_Golden Horse.glb"
+  },
+  {
+    "name": "MZ4250 - Warlock Male_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Warlock Male_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Warlock Male_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Warlock Male_2 2025.glb"
   },
   {
     "name": "MZ4250 - Water Elemental",
@@ -7824,6 +7944,12 @@
     "path": "Princes of the Apocalypse/MZ4250 - Weeping Colossus_2025.glb"
   },
   {
+    "name": "MZ4250 - Black Rose Bearer 4K",
+    "folder": "Spelljammer - Adventures in Space",
+    "subfolder": "",
+    "path": "Spelljammer - Adventures in Space/MZ4250 - Black Rose Bearer 4K.glb"
+  },
+  {
     "name": "MZ4250 - Eldritch Lich 2025",
     "folder": "Spelljammer - Adventures in Space",
     "subfolder": "",
@@ -7888,6 +8014,12 @@
     "folder": "Spelljammer - Adventures in Space",
     "subfolder": "",
     "path": "Spelljammer - Adventures in Space/MZ4250 - Plasmoid Wizard_2.glb"
+  },
+  {
+    "name": "MZ4250 - Psurlon",
+    "folder": "Spelljammer - Adventures in Space",
+    "subfolder": "",
+    "path": "Spelljammer - Adventures in Space/MZ4250 - Psurlon.glb"
   },
   {
     "name": "MZ4250 - Spelljammer Ship v2",
@@ -8022,10 +8154,34 @@
     "path": "Tales from the Yawning Portal/MZ4250 - Amphisbaena.glb"
   },
   {
+    "name": "MZ4250 - Bagpipes",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Bagpipes.glb"
+  },
+  {
     "name": "MZ4250 - Ballista",
     "folder": "Terrain, Ships & Scatter",
     "subfolder": "",
     "path": "Terrain, Ships & Scatter/MZ4250 - Ballista.glb"
+  },
+  {
+    "name": "MZ4250 - Bugle",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Bugle.glb"
+  },
+  {
+    "name": "MZ4250 - Fancy Lute",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Fancy Lute.glb"
+  },
+  {
+    "name": "MZ4250 - Flute",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Flute.glb"
   },
   {
     "name": "MZ4250 - Galleon_Pirate",
@@ -8038,6 +8194,12 @@
     "folder": "Terrain, Ships & Scatter",
     "subfolder": "",
     "path": "Terrain, Ships & Scatter/MZ4250 - Galleon_Royal.glb"
+  },
+  {
+    "name": "MZ4250 - Horn",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Horn.glb"
   },
   {
     "name": "MZ4250 - Kobold Cannon",
@@ -8056,6 +8218,12 @@
     "folder": "Terrain, Ships & Scatter",
     "subfolder": "",
     "path": "Terrain, Ships & Scatter/MZ4250 - Open Grave Site_old.glb"
+  },
+  {
+    "name": "MZ4250 - Pan Flute",
+    "folder": "Terrain, Ships & Scatter",
+    "subfolder": "",
+    "path": "Terrain, Ships & Scatter/MZ4250 - Pan Flute.glb"
   },
   {
     "name": "MZ4250 - Summoning Cirle Animated",
@@ -8296,6 +8464,12 @@
     "folder": "Tomb of Annihilation",
     "subfolder": "",
     "path": "Tomb of Annihilation/MZ4250 - Volothamp Geddarm.glb"
+  },
+  {
+    "name": "MZ4250 - Grinning Gargoyle Trapped",
+    "folder": "Tomb of Horrors",
+    "subfolder": "",
+    "path": "Tomb of Horrors/MZ4250 - Grinning Gargoyle Trapped.glb"
   },
   {
     "name": "MZ4250 - Aboleth Nihileth",
@@ -8662,6 +8836,12 @@
     "folder": "Waterdeep - Dungeon of the Mad Mage",
     "subfolder": "",
     "path": "Waterdeep - Dungeon of the Mad Mage/MZ4250 - Neothelid.glb"
+  },
+  {
+    "name": "MZ4250 - Shock Stomper",
+    "folder": "Waterdeep - Dungeon of the Mad Mage",
+    "subfolder": "",
+    "path": "Waterdeep - Dungeon of the Mad Mage/MZ4250 - Shock Stomper.glb"
   },
   {
     "name": "MZ4250 - Yuan-Ti Abomination_Cobra",
