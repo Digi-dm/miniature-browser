@@ -1746,6 +1746,18 @@
     "path": "Misc/S/MZ4250 - Skeleton Samurai Ranged.glb"
   },
   {
+    "name": "MZ4250 - Slenderman",
+    "folder": "Misc",
+    "subfolder": "S",
+    "path": "Misc/S/MZ4250 - Slenderman.glb"
+  },
+  {
+    "name": "MZ4250 - Slenderman_tentacles",
+    "folder": "Misc",
+    "subfolder": "S",
+    "path": "Misc/S/MZ4250 - Slenderman_tentacles.glb"
+  },
+  {
     "name": "MZ4250 - Tanuki",
     "folder": "Misc",
     "subfolder": "T",
@@ -3300,6 +3312,30 @@
     "path": "Monster Manual/M/Modrones/MZ4250 - Duodrone Updated.glb"
   },
   {
+    "name": "MZ4250 - Dust Mephit_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Dust Mephit_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Dust Mephit_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Dust Mephit_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Dust Mephit_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Dust Mephit_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Dust Mephit_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Dust Mephit_4 2025.glb"
+  },
+  {
     "name": "MZ4250 - Eagle Updated",
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
@@ -3388,6 +3424,18 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
     "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Elf Female Paladin_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Elf Wizard Female_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Elf Wizard Female_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Elf Wizard Female_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Elf Wizard Female_2 2025.glb"
   },
   {
     "name": "MZ4250 - Empyrean",
@@ -4434,6 +4482,30 @@
     "path": "Monster Manual/E/Elementals/MZ4250 - Ice Elemental.glb"
   },
   {
+    "name": "MZ4250 - Ice Mephit_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Ice Mephit_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Ice Mephit_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Ice Mephit_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Ice Mephit_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Ice Mephit_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Ice Mephit_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Ice Mephit_4 2025.glb"
+  },
+  {
     "name": "MZ4250 - Imp",
     "folder": "Monster Manual",
     "subfolder": "D/Devils",
@@ -4758,6 +4830,30 @@
     "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Mage Female.glb"
   },
   {
+    "name": "MZ4250 - Magma Mephit_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Magma Mephit_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Magma Mephit_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Magma Mephit_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Magma Mephit_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Magma Mephit_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Magma Mephit_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Magma Mephit_4 2025.glb"
+  },
+  {
     "name": "MZ4250 - Magmin",
     "folder": "Monster Manual",
     "subfolder": "M",
@@ -5008,6 +5104,30 @@
     "folder": "Monster Manual",
     "subfolder": "M/Modrones",
     "path": "Monster Manual/M/Modrones/MZ4250 - Monodrone.glb"
+  },
+  {
+    "name": "MZ4250 - Mud Mephit_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Mud Mephit_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Mud Mephit_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Mud Mephit_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Mud Mephit_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Mud Mephit_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Mud Mephit_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Mud Mephit_4 2025.glb"
   },
   {
     "name": "MZ4250 - Mummy",
@@ -5370,6 +5490,12 @@
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Pack Mule.glb"
   },
   {
+    "name": "MZ4250 - Pact Vampire 2025",
+    "folder": "Monster Manual",
+    "subfolder": "V/Vampire",
+    "path": "Monster Manual/V/Vampire/MZ4250 - Pact Vampire 2025.glb"
+  },
+  {
     "name": "MZ4250 - Panther",
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
@@ -5616,6 +5742,18 @@
     "path": "Monster Manual/R/MZ4250 - Roper.glb"
   },
   {
+    "name": "MZ4250 - Roper attacking 2025",
+    "folder": "Monster Manual",
+    "subfolder": "R",
+    "path": "Monster Manual/R/MZ4250 - Roper attacking 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Roper hiding 2025",
+    "folder": "Monster Manual",
+    "subfolder": "R",
+    "path": "Monster Manual/R/MZ4250 - Roper hiding 2025.glb"
+  },
+  {
     "name": "MZ4250 - Rug of Smothering",
     "folder": "Monster Manual",
     "subfolder": "R",
@@ -5626,6 +5764,18 @@
     "folder": "Monster Manual",
     "subfolder": "R",
     "path": "Monster Manual/R/MZ4250 - Rust Monster.glb"
+  },
+  {
+    "name": "MZ4250 - Rust Monster_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "R",
+    "path": "Monster Manual/R/MZ4250 - Rust Monster_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Rust Monster_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "R",
+    "path": "Monster Manual/R/MZ4250 - Rust Monster_2 2025.glb"
   },
   {
     "name": "MZ4250 - Sabre Toothed Tiger",
@@ -5820,10 +5970,46 @@
     "path": "Monster Manual/S/MZ4250 - Skeleton_greatsword.glb"
   },
   {
+    "name": "MZ4250 - Skeleton_melee 2025",
+    "folder": "Monster Manual",
+    "subfolder": "S",
+    "path": "Monster Manual/S/MZ4250 - Skeleton_melee 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Skeleton_ranged 2025",
+    "folder": "Monster Manual",
+    "subfolder": "S",
+    "path": "Monster Manual/S/MZ4250 - Skeleton_ranged 2025.glb"
+  },
+  {
     "name": "MZ4250 - Slaad Red",
     "folder": "Monster Manual",
     "subfolder": "S/Slaadi",
     "path": "Monster Manual/S/Slaadi/MZ4250 - Slaad Red.glb"
+  },
+  {
+    "name": "MZ4250 - Smoke Mephit_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Smoke Mephit_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Smoke Mephit_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Smoke Mephit_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Smoke Mephit_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Smoke Mephit_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Smoke Mephit_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Smoke Mephit_4 2025.glb"
   },
   {
     "name": "MZ4250 - Spectator",
@@ -5914,6 +6100,30 @@
     "folder": "Monster Manual",
     "subfolder": "S",
     "path": "Monster Manual/S/MZ4250 - Squid_attack_2025.glb"
+  },
+  {
+    "name": "MZ4250 - Steam Mephit_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Steam Mephit_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Steam Mephit_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Steam Mephit_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Steam Mephit_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Steam Mephit_3 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Steam Mephit_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "M/Mephit",
+    "path": "Monster Manual/M/Mephit/MZ4250 - Steam Mephit_4 2025.glb"
   },
   {
     "name": "MZ4250 - Stirge",
@@ -6216,6 +6426,12 @@
     "path": "Monster Manual/V/Vampire/MZ4250 - Vampire Spawn Male.glb"
   },
   {
+    "name": "MZ4250 - Vampre_male 2025",
+    "folder": "Monster Manual",
+    "subfolder": "V/Vampire",
+    "path": "Monster Manual/V/Vampire/MZ4250 - Vampre_male 2025.glb"
+  },
+  {
     "name": "MZ4250 - Veteran",
     "folder": "Monster Manual",
     "subfolder": "_Appendix B_Misc NPCs",
@@ -6454,6 +6670,12 @@
     "folder": "Monster Manual",
     "subfolder": "_Appendix A_ Miscellaneous Creatures",
     "path": "Monster Manual/_Appendix A_ Miscellaneous Creatures/MZ4250 - Winter Wolf.glb"
+  },
+  {
+    "name": "MZ4250 - Witch_4 2025",
+    "folder": "Monster Manual",
+    "subfolder": "W",
+    "path": "Monster Manual/W/MZ4250 - Witch_4 2025.glb"
   },
   {
     "name": "MZ4250 - Wizard Female with Giant Paintbrush_1 2025",
@@ -8452,6 +8674,18 @@
     "folder": "The Wild Beyond the Witchlight",
     "subfolder": "",
     "path": "The Wild Beyond the Witchlight/MZ4250 - Thaco.glb"
+  },
+  {
+    "name": "MZ4250 - Wrath of the Iron Heart",
+    "folder": "The Wild Beyond the Witchlight",
+    "subfolder": "",
+    "path": "The Wild Beyond the Witchlight/MZ4250 - Wrath of the Iron Heart.glb"
+  },
+  {
+    "name": "MZ4250 - Wrath of the Iron Heart_aged",
+    "folder": "The Wild Beyond the Witchlight",
+    "subfolder": "",
+    "path": "The Wild Beyond the Witchlight/MZ4250 - Wrath of the Iron Heart_aged.glb"
   },
   {
     "name": "King of Feathers",
