@@ -582,6 +582,12 @@
     "path": "Baldur's Gate_ Descent into Avernus/MZ4250 - Amrik Vanthapur.glb"
   },
   {
+    "name": "MZ4250 - Archduke Zariel of Avernus",
+    "folder": "Baldur's Gate_ Descent into Avernus",
+    "subfolder": "",
+    "path": "Baldur's Gate_ Descent into Avernus/MZ4250 - Archduke Zariel of Avernus.glb"
+  },
+  {
     "name": "MZ4250 - Bel",
     "folder": "Baldur's Gate_ Descent into Avernus",
     "subfolder": "",
@@ -930,6 +936,36 @@
     "path": "Eberron Rising from the Last War/MZ4250 - Tsucora Quori.glb"
   },
   {
+    "name": "MZ4250 - Animated Breath_Acid",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Animated Breath_Acid.glb"
+  },
+  {
+    "name": "MZ4250 - Animated Breath_Fire",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Animated Breath_Fire.glb"
+  },
+  {
+    "name": "MZ4250 - Animated Breath_Ice",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Animated Breath_Ice.glb"
+  },
+  {
+    "name": "MZ4250 - Animated Breath_Lightning",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Animated Breath_Lightning.glb"
+  },
+  {
+    "name": "MZ4250 - Animated Breath_Poison",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Animated Breath_Poison.glb"
+  },
+  {
     "name": "MZ4250 - Bahamut the Platinum Dragon",
     "folder": "Fizban_s Treasury of Dragons",
     "subfolder": "",
@@ -994,6 +1030,18 @@
     "folder": "Fizban_s Treasury of Dragons",
     "subfolder": "",
     "path": "Fizban_s Treasury of Dragons/MZ4250 - Elder Brain Dragon.glb"
+  },
+  {
+    "name": "MZ4250 - Hollow Dragon",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Hollow Dragon.glb"
+  },
+  {
+    "name": "MZ4250 - Metallic Peacekeeper",
+    "folder": "Fizban_s Treasury of Dragons",
+    "subfolder": "",
+    "path": "Fizban_s Treasury of Dragons/MZ4250 - Metallic Peacekeeper.glb"
   },
   {
     "name": "MZ4250 - Deathpact Angel",
@@ -1828,6 +1876,30 @@
     "folder": "Monster Manual",
     "subfolder": "A",
     "path": "Monster Manual/A/MZ4250 - Aboleth 2.glb"
+  },
+  {
+    "name": "MZ4250 - Acolyte Female_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Acolyte Female_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Acolyte Female_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Acolyte Female_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Acolyte Male_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Acolyte Male_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Acolyte Male_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "_Appendix B_Misc NPCs",
+    "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Acolyte Male_2 2025.glb"
   },
   {
     "name": "MZ4250 - Adult Green Dragon_2025",
@@ -4518,6 +4590,12 @@
     "path": "Monster Manual/I/MZ4250 - Intellect Devourer.glb"
   },
   {
+    "name": "MZ4250 - Intellect Devourer 2025",
+    "folder": "Monster Manual",
+    "subfolder": "I",
+    "path": "Monster Manual/I/MZ4250 - Intellect Devourer 2025.glb"
+  },
+  {
     "name": "MZ4250 - Invisible Stalker",
     "folder": "Monster Manual",
     "subfolder": "I",
@@ -5280,6 +5358,18 @@
     "path": "Monster Manual/_Appendix B_Misc NPCs/MZ4250 - Noblewoman on Throne.glb"
   },
   {
+    "name": "MZ4250 - Nosferatu Vampire Female 2025",
+    "folder": "Monster Manual",
+    "subfolder": "V/Vampire",
+    "path": "Monster Manual/V/Vampire/MZ4250 - Nosferatu Vampire Female 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Nosferatu Vampire Male 2025",
+    "folder": "Monster Manual",
+    "subfolder": "V/Vampire",
+    "path": "Monster Manual/V/Vampire/MZ4250 - Nosferatu Vampire Male 2025.glb"
+  },
+  {
     "name": "MZ4250 - Nothic",
     "folder": "Monster Manual",
     "subfolder": "N",
@@ -5854,6 +5944,18 @@
     "folder": "Monster Manual",
     "subfolder": "D/Demons",
     "path": "Monster Manual/D/Demons/MZ4250 - Shadow Demon.glb"
+  },
+  {
+    "name": "MZ4250 - Shadow Demon_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Demons",
+    "path": "Monster Manual/D/Demons/MZ4250 - Shadow Demon_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Shadow Demon_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "D/Demons",
+    "path": "Monster Manual/D/Demons/MZ4250 - Shadow Demon_2 2025.glb"
   },
   {
     "name": "MZ4250 - Shadow_2025",
@@ -6718,6 +6820,24 @@
     "folder": "Monster Manual",
     "subfolder": "W",
     "path": "Monster Manual/W/MZ4250 - Wraith.glb"
+  },
+  {
+    "name": "MZ4250 - Wraith_1 2025",
+    "folder": "Monster Manual",
+    "subfolder": "W",
+    "path": "Monster Manual/W/MZ4250 - Wraith_1 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Wraith_2 2025",
+    "folder": "Monster Manual",
+    "subfolder": "W",
+    "path": "Monster Manual/W/MZ4250 - Wraith_2 2025.glb"
+  },
+  {
+    "name": "MZ4250 - Wraith_3 2025",
+    "folder": "Monster Manual",
+    "subfolder": "W",
+    "path": "Monster Manual/W/MZ4250 - Wraith_3 2025.glb"
   },
   {
     "name": "MZ4250 - Wyvern",
@@ -8164,6 +8284,12 @@
     "folder": "Princes of the Apocalypse",
     "subfolder": "",
     "path": "Princes of the Apocalypse/MZ4250 - Weeping Colossus_2025.glb"
+  },
+  {
+    "name": "MZ4250 - Feonor 2025",
+    "folder": "Ravenloft The Horrors Within",
+    "subfolder": "",
+    "path": "Ravenloft The Horrors Within/MZ4250 - Feonor 2025.glb"
   },
   {
     "name": "MZ4250 - Black Rose Bearer 4K",
